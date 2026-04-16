@@ -20,3 +20,4 @@ def test_two_passwords_are_different():
     password1 = generate_password(12)
     password2 = generate_password(12)
     assert password1 != password2
+    
