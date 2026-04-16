@@ -25,5 +25,6 @@ pytest
 ```
 
 ## Автор
+A_Pobeda
 
 Kodland
