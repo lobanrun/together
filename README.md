@@ -25,6 +25,8 @@ pytest
 ```
 
 ## Автор
+Лобанов
+
 A_Pobeda
 
 Kodland
